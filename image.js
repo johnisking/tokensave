@@ -1,5 +1,5 @@
 // TokenSave — AI Image Cost Calculator page (tokensave.app/image)
-// Prices: USD per generated image, checked 2026-10-05.
+// Prices: USD per generated image, checked 2026-11-23.
 //   official = the model maker's own API pricing page
 //   runway   = Runway API pricing page (1 credit = $0.01)
 // Sources:
@@ -7,7 +7,9 @@
 //   Grok Imagine .............. docs.x.ai/developers/pricing (Imagine API)
 //   FLUX.2 .................... bfl.ai/pricing (first MP + each additional MP; 1 MP = 1024x1024, max 4 MP)
 //   Luma Uni-1.1 .............. lumalabs.ai/api/pricing (text-to-image at 2048px)
-//   GPT Image, Seedream 5, Runway Gen-4 Image ... docs.dev.runwayml.com/guides/pricing
+//   GPT Image, Seedream 5 / 5.5, MiniMax H3 Image, Runway Gen-4 Image ... docs.dev.runwayml.com/guides/pricing (GPT Image 2.5/2.6: 1:1 aspect ratio)
+//   FLUX 3 Image ............... bfl.ai/pricing (per image by tier)
+// Grok Imagine Image Quality removed: xAI retired it on 2026-11-02 (now routes to Image 2.0 low).
 // Resolutions: 0.5k = 512px, 1k = 1024px, 2k = 2048px (4 MP), 4k = 4096px (16 MP)
 
 import { tr, fx } from './common.js';
@@ -24,13 +26,18 @@ const MODELS = [
     p: { '1k': 0.0336 } },
   { name: 'Nano Banana Pro',             sub: 'Gemini 3 Pro Image', by: 'Google', src: 'official',
     p: { '1k': 0.134, '2k': 0.134, '4k': 0.24 } },
-  { name: 'GPT Image 2.5 · low',         by: 'OpenAI', src: 'runway', p: { '1k': 0.01, '2k': 0.01, '4k': 0.02 } },
-  { name: 'GPT Image 2.5 · medium',      by: 'OpenAI', src: 'runway', p: { '1k': 0.05, '2k': 0.05, '4k': 0.11 } },
-  { name: 'GPT Image 2.5 · high',        by: 'OpenAI', src: 'runway', p: { '1k': 0.16, '2k': 0.16, '4k': 0.19 } },
-  { name: 'GPT Image 2.5 · xhigh',       by: 'OpenAI', src: 'runway', p: { '1k': 0.28, '2k': 0.28, '4k': 0.34 } },
-  { name: 'GPT Image 2.5 · max',         by: 'OpenAI', src: 'runway', p: { '1k': 0.63, '2k': 0.63, '4k': 0.76 } },
+  { name: 'GPT Image 2.6 · low',         by: 'OpenAI', src: 'runway', p: { '1k': 0.05, '2k': 0.08, '4k': 0.09 } },
+  { name: 'GPT Image 2.6 · medium',      by: 'OpenAI', src: 'runway', p: { '1k': 0.09, '2k': 0.13, '4k': 0.16 } },
+  { name: 'GPT Image 2.6 · high',        by: 'OpenAI', src: 'runway', p: { '1k': 0.11, '2k': 0.16, '4k': 0.19 } },
+  { name: 'GPT Image 2.5 · low',         by: 'OpenAI', src: 'runway', p: { '1k': 0.02, '2k': 0.02, '4k': 0.03 } },
+  { name: 'GPT Image 2.5 · medium',      by: 'OpenAI', src: 'runway', p: { '1k': 0.03, '2k': 0.04, '4k': 0.05 } },
+  { name: 'GPT Image 2.5 · high',        by: 'OpenAI', src: 'runway', p: { '1k': 0.11, '2k': 0.16, '4k': 0.19 } },
+  { name: 'GPT Image 2.5 · xhigh',       by: 'OpenAI', src: 'runway', p: { '1k': 0.19, '2k': 0.28, '4k': 0.34 } },
+  { name: 'GPT Image 2.5 · max',         by: 'OpenAI', src: 'runway', p: { '1k': 0.42, '2k': 0.63, '4k': 0.75 } },
   { name: 'GPT Image 2 · medium',        by: 'OpenAI', src: 'runway', p: { '1k': 0.05, '2k': 0.05, '4k': 0.11 } },
   { name: 'GPT Image 2 · high',          by: 'OpenAI', src: 'runway', p: { '1k': 0.20, '2k': 0.20, '4k': 0.41 } },
+  { name: 'FLUX 3 Image',                by: 'Black Forest Labs', src: 'official', p: { '1k': 0.048, '2k': 0.10, '4k': 0.607 } },
+  { name: 'FLUX 3 Image Klein',          by: 'Black Forest Labs', src: 'official', p: { '1k': 0.009, '2k': 0.014, '4k': 0.036 } },
   { name: 'FLUX.2 [max]',                by: 'Black Forest Labs', src: 'official', p: flux(0.07, 0.03) },
   { name: 'FLUX.2 [pro]',                by: 'Black Forest Labs', src: 'official', p: flux(0.03, 0.015) },
   { name: 'FLUX.2 [flex]',               by: 'Black Forest Labs', src: 'official', p: flux(0.05, 0.05) },
@@ -38,10 +45,12 @@ const MODELS = [
   { name: 'FLUX.2 [klein] 4B',           by: 'Black Forest Labs', src: 'official', p: flux(0.014, 0.001) },
   { name: 'Grok Imagine Image 2.0 · low',    by: 'xAI', src: 'official', p: { '1k': 0.04, '2k': 0.06 } },
   { name: 'Grok Imagine Image 2.0 · medium', by: 'xAI', src: 'official', p: { '1k': 0.06, '2k': 0.08 } },
-  { name: 'Grok Imagine Image Quality',  by: 'xAI', src: 'official', p: { '1k': 0.05, '2k': 0.07 } },
   { name: 'Grok Imagine Image',          by: 'xAI', src: 'official', p: { '1k': 0.02, '2k': 0.02 } },
+  { name: 'Seedream 5.5',                by: 'ByteDance', src: 'runway', p: { '1k': 0.02, '2k': 0.04 } },
   { name: 'Seedream 5 Pro',              by: 'ByteDance', src: 'runway', p: { '1k': 0.05, '2k': 0.09 } },
   { name: 'Seedream 5 Lite',             by: 'ByteDance', src: 'runway', p: { '1k': 0.04, '2k': 0.04 } },
+  { name: 'Seedream 5 Flash',            by: 'ByteDance', src: 'runway', p: { '1k': 0.02, '2k': 0.02 } },
+  { name: 'MiniMax H3 Image',            by: 'MiniMax', src: 'runway', p: { '1k': 0.03, '2k': 0.03, '4k': 0.07 } },
   { name: 'Luma Uni-1.1',                by: 'Luma AI', src: 'official', p: { '2k': 0.0404 } },
   { name: 'Luma Uni-1.1 Max',            by: 'Luma AI', src: 'official', p: { '2k': 0.10 } },
   { name: 'Runway Gen-4 Image',          by: 'Runway', src: 'official', p: { '0.5k': 0.05, '1k': 0.08 },
