@@ -1,27 +1,27 @@
 {
 "https://tokensave.app/": {
-"date": "2026-10-23",
-"hash": "9020f596efe988f5"
+"date": "2026-11-30",
+"hash": "bcf3df21d59212a5"
 },
 "https://tokensave.app/about": {
-"date": "2026-10-21",
-"hash": "bd10864a8dfe8dd1"
+"date": "2026-11-30",
+"hash": "61f06dcf8e158b39"
 },
 "https://tokensave.app/agents": {
-"date": "2026-10-03",
-"hash": "7c79a1f95040bb93"
+"date": "2026-11-30",
+"hash": "ad8a5dfa445c3cc0"
 },
 "https://tokensave.app/ai-game-cost-calculator": {
-"date": "2026-10-23",
-"hash": "98b1ece49ee0316d"
+"date": "2026-11-30",
+"hash": "c81267c42b28819f"
 },
 "https://tokensave.app/author/jonhisking": {
-"date": "2026-11-13",
-"hash": "4d92b5df5fee4723"
+"date": "2026-11-30",
+"hash": "a6da510048e416b2"
 },
 "https://tokensave.app/blog/": {
-"date": "2026-10-30",
-"hash": "e6b16daa3cca3ae2"
+"date": "2026-11-30",
+"hash": "d03fe9ff07ec3eb3"
 },
 "https://tokensave.app/blog/chatgpt-free-vs-paid": {
 "date": "2026-10-16",
@@ -32,88 +32,88 @@
 "hash": "2037a5d83f2a0edd"
 },
 "https://tokensave.app/blog/chatgpt-pro-100-vs-200-vs-500": {
-"date": "2026-10-20",
-"hash": "01f6877075325c9f"
+"date": "2026-11-30",
+"hash": "33e7d62537d878f5"
 },
 "https://tokensave.app/blog/chatgpt-pro-vs-claude-max": {
-"date": "2026-10-16",
-"hash": "a7a2f781c1d147e2"
+"date": "2026-11-30",
+"hash": "2e1f6b4680d9b824"
 },
 "https://tokensave.app/blog/chatgpt-usage-limits": {
-"date": "2026-10-20",
-"hash": "3bcb4297b56dd0ac"
+"date": "2026-11-30",
+"hash": "fc8b23c4d2c8d980"
 },
 "https://tokensave.app/blog/check-claude-code-usage": {
-"date": "2026-10-16",
-"hash": "9e2e33b0dc315060"
+"date": "2026-11-30",
+"hash": "25aa5d459b9e9f3b"
 },
 "https://tokensave.app/blog/claude-code-cache-break-cost": {
-"date": "2026-10-20",
-"hash": "b0bbe5d99c3ff69c"
+"date": "2026-11-30",
+"hash": "b53614af6636a5b4"
 },
 "https://tokensave.app/blog/claude-code-cost-per-month": {
-"date": "2026-10-23",
-"hash": "e73b4d560a14e7ee"
+"date": "2026-11-30",
+"hash": "ebaa200613e43495"
 },
 "https://tokensave.app/blog/claude-code-save-tokens": {
-"date": "2026-10-16",
-"hash": "53a20054d5ed1d9f"
+"date": "2026-11-30",
+"hash": "e6d63266a4502254"
 },
 "https://tokensave.app/blog/claude-code-usage-limits": {
-"date": "2026-10-16",
-"hash": "38414e8101f46015"
+"date": "2026-11-30",
+"hash": "2a95f6f6c5b5dc91"
 },
 "https://tokensave.app/blog/claude-code-vs-codex-vs-cursor-cost": {
 "date": "2026-10-23",
 "hash": "60ae1e1f3c1e2eb6"
 },
 "https://tokensave.app/blog/claude-haiku-vs-opus": {
-"date": "2026-10-25",
-"hash": "8d1dec3fb514713c"
+"date": "2026-11-30",
+"hash": "5db4ce368880e3b0"
 },
 "https://tokensave.app/blog/claude-opus-5-5-effort": {
-"date": "2026-10-23",
-"hash": "55b6bd7d9abcc28f"
+"date": "2026-11-30",
+"hash": "e980be98a7a0c08c"
 },
 "https://tokensave.app/blog/claude-opus-5-vs-5-5": {
-"date": "2026-10-16",
-"hash": "e85492761f5e520d"
+"date": "2026-11-30",
+"hash": "51dd58f9760835a8"
 },
 "https://tokensave.app/blog/claude-pro-price": {
-"date": "2026-10-23",
-"hash": "1538f7367ec456b0"
+"date": "2026-11-30",
+"hash": "2aa0900d2a24e8f2"
 },
 "https://tokensave.app/blog/claude-sonnet-5-5-vs-opus-5-5": {
-"date": "2026-10-23",
-"hash": "889e2056a7e2666e"
+"date": "2026-11-30",
+"hash": "7fdc5c9e82f304b2"
 },
 "https://tokensave.app/blog/claude-token-cost": {
-"date": "2026-10-23",
-"hash": "ba8dd08bf3bd8ac3"
+"date": "2026-11-30",
+"hash": "74ba9fcdb28f1e99"
 },
 "https://tokensave.app/blog/claude-usage-limits": {
-"date": "2026-10-16",
-"hash": "6113415633d852f7"
+"date": "2026-11-30",
+"hash": "6d9e2e805876176b"
 },
 "https://tokensave.app/blog/codex-pricing": {
 "date": "2026-10-23",
 "hash": "50984bd0f7d9aaf2"
 },
 "https://tokensave.app/blog/codex-usage-limits": {
-"date": "2026-10-20",
-"hash": "d0e909ffe55df72f"
+"date": "2026-11-30",
+"hash": "527da03deb00d527"
 },
 "https://tokensave.app/blog/cursor-pricing": {
-"date": "2026-10-23",
-"hash": "334c87d251ac1a98"
+"date": "2026-11-30",
+"hash": "5409059607e9483d"
 },
 "https://tokensave.app/blog/deepseek-api-pricing": {
-"date": "2026-10-16",
-"hash": "ff5262ed3bef9ae0"
+"date": "2026-11-30",
+"hash": "c9583aec33d78dac"
 },
 "https://tokensave.app/blog/gemini-4-argon-api-pricing": {
-"date": "2026-10-16",
-"hash": "34e7df5de7946441"
+"date": "2026-11-30",
+"hash": "4b5fef85cfe2d86c"
 },
 "https://tokensave.app/blog/github-copilot-pricing": {
 "date": "2026-10-23",
@@ -124,56 +124,56 @@
 "hash": "c7178ec8f814eb11"
 },
 "https://tokensave.app/blog/gpt-6-1-sol-ultrafast-pricing": {
-"date": "2026-10-16",
-"hash": "1e40c32ffcbd7f0c"
+"date": "2026-11-30",
+"hash": "65339ebff18bdda9"
 },
 "https://tokensave.app/blog/gpt-6-api-pricing": {
-"date": "2026-10-20",
-"hash": "8bb91b7a7afc0ea0"
+"date": "2026-11-30",
+"hash": "c67448ce5c2cfcdf"
 },
 "https://tokensave.app/blog/grok-api-pricing": {
-"date": "2026-10-16",
-"hash": "8c5db0b1dbd7bdcb"
+"date": "2026-11-30",
+"hash": "3558555c70ac66ed"
 },
 "https://tokensave.app/blog/how-many-tokens-does-code-use": {
-"date": "2026-10-16",
-"hash": "dee398834dfa7015"
+"date": "2026-11-30",
+"hash": "3b17801cd24300f4"
 },
 "https://tokensave.app/blog/how-to-count-tokens-gpt-claude-gemini": {
-"date": "2026-10-20",
-"hash": "adc91ec7f6ebd28d"
+"date": "2026-11-30",
+"hash": "7e317da9b9411637"
 },
 "https://tokensave.app/blog/how-to-make-a-roblox-game-with-ai": {
-"date": "2026-10-16",
-"hash": "87c4767a9d1c8b40"
+"date": "2026-11-30",
+"hash": "295566f62c0b0185"
 },
 "https://tokensave.app/blog/indie-game-development-cost": {
 "date": "2026-10-16",
 "hash": "57fb18dd225166fb"
 },
 "https://tokensave.app/blog/json-vs-yaml-vs-csv-tokens": {
-"date": "2026-10-16",
-"hash": "298aab0a862f570f"
+"date": "2026-11-30",
+"hash": "c7759abe7d39ac1f"
 },
 "https://tokensave.app/blog/llm-api-pricing-comparison": {
-"date": "2026-10-20",
-"hash": "a63e36ee37210223"
+"date": "2026-11-30",
+"hash": "6b5b068adc78030f"
 },
 "https://tokensave.app/blog/muse-spark-1-3-api-pricing": {
-"date": "2026-10-23",
-"hash": "f6281dcdd0bdb0d2"
+"date": "2026-11-30",
+"hash": "af65d4edf576cd08"
 },
 "https://tokensave.app/blog/nano-banana-pricing": {
-"date": "2026-10-16",
-"hash": "948abffeeb824573"
+"date": "2026-11-30",
+"hash": "6ac77a1834f023bc"
 },
 "https://tokensave.app/blog/token-cost-by-language": {
-"date": "2026-10-16",
-"hash": "09c8decb0e040eaa"
+"date": "2026-11-30",
+"hash": "337fa3d20ca299e6"
 },
 "https://tokensave.app/blog/tokens-per-word": {
-"date": "2026-10-16",
-"hash": "d629981079c67ef9"
+"date": "2026-11-30",
+"hash": "eceee2657c6bf465"
 },
 "https://tokensave.app/blog/vibe-coding-a-game-beginner": {
 "date": "2026-10-16",
@@ -184,12 +184,12 @@
 "hash": "c9c2b18434787233"
 },
 "https://tokensave.app/claude-code-usage": {
-"date": "2026-11-18",
-"hash": "16e62789b19b437d"
+"date": "2026-11-30",
+"hash": "302d048693e92b0e"
 },
 "https://tokensave.app/claude-token-counter": {
-"date": "2026-11-10",
-"hash": "0a0be6e34d8d9c91"
+"date": "2026-11-30",
+"hash": "a4d0f7ce23dc487c"
 },
 "https://tokensave.app/compare/": {
 "date": "2026-11-10",
@@ -212,40 +212,40 @@
 "hash": "a5f6b469f61e8efe"
 },
 "https://tokensave.app/compare/gpt-6-2-astra-vs-claude-fable-5-2": {
-"date": "2026-11-28",
-"hash": "1d5e7539523caf66"
+"date": "2026-11-30",
+"hash": "c2f867f1379238dc"
 },
 "https://tokensave.app/compare/gpt-6-2-astra-vs-claude-opus-5-5": {
-"date": "2026-11-28",
-"hash": "cbb6029339eb40cd"
+"date": "2026-11-30",
+"hash": "79d844a05fa432b7"
 },
 "https://tokensave.app/compare/gpt-6-2-astra-vs-gemini-4-argon": {
-"date": "2026-11-28",
-"hash": "9b4a948b5605af29"
+"date": "2026-11-30",
+"hash": "588c25f00eaee708"
 },
 "https://tokensave.app/compare/gpt-6-2-sol-vs-claude-sonnet-5-5": {
-"date": "2026-11-28",
-"hash": "11fa6179c826285e"
+"date": "2026-11-30",
+"hash": "2f09f20df0c1cc58"
 },
 "https://tokensave.app/compare/gpt-6-astra-vs-claude-fable-5-2": {
 "date": "2026-11-10",
 "hash": "6cf474a77320a283"
 },
 "https://tokensave.app/compare/gpt-6-astra-vs-gpt-6-2-astra": {
-"date": "2026-11-28",
-"hash": "03e6a6942c5b6acc"
+"date": "2026-11-30",
+"hash": "fb6bbc5f672ce1f6"
 },
 "https://tokensave.app/compare/gpt-6-luna-vs-claude-haiku-4-5": {
-"date": "2026-11-28",
-"hash": "e52c5df74f9d0e91"
+"date": "2026-11-30",
+"hash": "ceb7e98097507f6b"
 },
 "https://tokensave.app/compare/gpt-6-sol-vs-gpt-6-astra": {
 "date": "2026-11-10",
 "hash": "c35c64230c272e15"
 },
 "https://tokensave.app/contact": {
-"date": "2026-10-02",
-"hash": "c44351f92f2824a4"
+"date": "2026-11-30",
+"hash": "bb048eab74d0ea46"
 },
 "https://tokensave.app/cs/blog/cestina-tokeny-gpt": {
 "date": "2026-10-16",
@@ -256,128 +256,128 @@
 "hash": "952d603727f71d7a"
 },
 "https://tokensave.app/data/": {
-"date": "2026-11-13",
-"hash": "69e079d1db9b1c0b"
+"date": "2026-11-30",
+"hash": "d00ef6fc863db21a"
 },
 "https://tokensave.app/data/ai-agent-web-search-tokens": {
-"date": "2026-10-23",
-"hash": "4ee76f46130afb3e"
+"date": "2026-11-30",
+"hash": "1e118cfe1bcbfda2"
 },
 "https://tokensave.app/data/ai-coding-limit-line": {
-"date": "2026-10-25",
-"hash": "03327e2cb077fe62"
+"date": "2026-11-30",
+"hash": "689ade374c6cbfcd"
 },
 "https://tokensave.app/data/ai-coding-prompt-language": {
-"date": "2026-10-23",
-"hash": "cb0bcbf0f19a3e0c"
+"date": "2026-11-30",
+"hash": "e25aed726ace6c15"
 },
 "https://tokensave.app/data/ai-coffee-break-cache-cost": {
-"date": "2026-10-23",
-"hash": "94620a8fb269bfa2"
+"date": "2026-11-30",
+"hash": "d60b7dab5e4827d6"
 },
 "https://tokensave.app/data/ai-politeness-token-cost": {
-"date": "2026-10-23",
-"hash": "76501ee8c7e20910"
+"date": "2026-11-30",
+"hash": "7f178048f0825e4b"
 },
 "https://tokensave.app/data/antigravity-cli-vs-claude-code-vs-codex": {
-"date": "2026-10-23",
-"hash": "8a1c100014fb58ec"
+"date": "2026-11-30",
+"hash": "bdc5079017cae4d0"
 },
 "https://tokensave.app/data/blender-mcp-token-cost": {
-"date": "2026-10-23",
-"hash": "def335ecce51676c"
+"date": "2026-11-30",
+"hash": "11907da581a00a6b"
 },
 "https://tokensave.app/data/browser-mcp-token-cost": {
-"date": "2026-10-24",
-"hash": "ffc3ee13914a84bd"
+"date": "2026-11-30",
+"hash": "773daebfb29ff58e"
 },
 "https://tokensave.app/data/claude-code-baseline-tokens-by-version": {
-"date": "2026-10-25",
-"hash": "1b8472df02378487"
+"date": "2026-11-30",
+"hash": "ba71b82ffa8eee25"
 },
 "https://tokensave.app/data/claude-code-harness-cost": {
-"date": "2026-10-23",
-"hash": "c3780ffe323f14e0"
+"date": "2026-11-30",
+"hash": "f313c4ca11e8b5ac"
 },
 "https://tokensave.app/data/claude-code-vs-codex-tokens": {
-"date": "2026-10-23",
-"hash": "c63abe55c8b8d01f"
+"date": "2026-11-30",
+"hash": "1f99993801060807"
 },
 "https://tokensave.app/data/claude-edge-case-prompts": {
-"date": "2026-10-30",
-"hash": "8f388d0848b7eee0"
+"date": "2026-11-30",
+"hash": "ec7515ff9d292dde"
 },
 "https://tokensave.app/data/claude-effort-cost": {
-"date": "2026-10-23",
-"hash": "7071ab9fc792848c"
+"date": "2026-11-30",
+"hash": "884f6736de40f3ab"
 },
 "https://tokensave.app/data/claude-fable-5-2-real-bugs": {
-"date": "2026-11-13",
-"hash": "3a205aae97b800a4"
+"date": "2026-11-30",
+"hash": "0b80619b4e9af981"
 },
 "https://tokensave.app/data/claude-haiku-vs-opus-real-bugs": {
-"date": "2026-10-26",
-"hash": "1f5669fc718d8111"
+"date": "2026-11-30",
+"hash": "b5fdd084f572c798"
 },
 "https://tokensave.app/data/claude-md-agents-md-size": {
-"date": "2026-10-23",
-"hash": "3890d016d429ea09"
+"date": "2026-11-30",
+"hash": "362c583a34c8b6ec"
 },
 "https://tokensave.app/data/claude-subagent-effort": {
-"date": "2026-11-07",
-"hash": "193e81c9640f4360"
+"date": "2026-11-30",
+"hash": "1c1ee37328bb9929"
 },
 "https://tokensave.app/data/claude-subagent-model-by-version": {
-"date": "2026-11-08",
-"hash": "cf59e28b9dd408d9"
+"date": "2026-11-30",
+"hash": "47c0849242c2142f"
 },
 "https://tokensave.app/data/claude-web-search-by-language": {
-"date": "2026-10-23",
-"hash": "2480c44c8b785ad3"
+"date": "2026-11-30",
+"hash": "6923aed9e11f5647"
 },
 "https://tokensave.app/data/image-token-cost": {
-"date": "2026-10-23",
-"hash": "4ae2b73c81cf3705"
+"date": "2026-11-30",
+"hash": "fb3b712bdd36a1f4"
 },
 "https://tokensave.app/data/language-tax-index": {
-"date": "2026-10-23",
-"hash": "65addd5e5f40b0ed"
+"date": "2026-11-30",
+"hash": "312c88f4d9f1eb47"
 },
 "https://tokensave.app/data/long-chat-vs-new-chat-cost": {
-"date": "2026-10-23",
-"hash": "3d0c4a55e9b4aef6"
+"date": "2026-11-30",
+"hash": "90fbba62d946e8e5"
 },
 "https://tokensave.app/data/output-tokens-per-character-by-model": {
-"date": "2026-10-24",
-"hash": "66b97eddbd3d97d0"
+"date": "2026-11-30",
+"hash": "b3b00a64c9fb9617"
 },
 "https://tokensave.app/data/pdf-token-cost": {
-"date": "2026-10-23",
-"hash": "46478aa1a9c23e7f"
+"date": "2026-11-30",
+"hash": "76c201b4bae9570a"
 },
 "https://tokensave.app/data/text-as-image-token-cost": {
-"date": "2026-10-23",
-"hash": "9957c58ae8a4230f"
+"date": "2026-11-30",
+"hash": "78d71ab587298b1e"
 },
 "https://tokensave.app/data/token-cost-by-format": {
-"date": "2026-10-23",
-"hash": "9dc06dc7448de1ad"
+"date": "2026-11-30",
+"hash": "c1b7612acb22f055"
 },
 "https://tokensave.app/data/token-cost-by-language": {
-"date": "2026-10-23",
-"hash": "8c267ea3960eafd3"
+"date": "2026-11-30",
+"hash": "7ce56f306cb2ff04"
 },
 "https://tokensave.app/data/token-cost-by-language-claude-gemini": {
-"date": "2026-10-23",
-"hash": "40f654bd44984189"
+"date": "2026-11-30",
+"hash": "284026fc1b04bdab"
 },
 "https://tokensave.app/data/token-cost-by-programming-language": {
-"date": "2026-10-23",
-"hash": "bea2e38102db2a43"
+"date": "2026-11-30",
+"hash": "9d113b653dde3172"
 },
 "https://tokensave.app/data/vibe-coding-by-claude-model": {
-"date": "2026-10-23",
-"hash": "4bb0f9e09feb81b3"
+"date": "2026-11-30",
+"hash": "8c8553a5dfc70b41"
 },
 "https://tokensave.app/de/": {
 "date": "2026-10-21",
@@ -408,8 +408,8 @@
 "hash": "0a052cd811a9859e"
 },
 "https://tokensave.app/es/blog/claude-code-limites-de-uso": {
-"date": "2026-10-16",
-"hash": "695dace65ea2b431"
+"date": "2026-11-30",
+"hash": "f2b211b963961bb6"
 },
 "https://tokensave.app/es/blog/claude-code-precio": {
 "date": "2026-10-16",
@@ -424,8 +424,8 @@
 "hash": "3bf20e856d4dfa6a"
 },
 "https://tokensave.app/es/blog/codex-limites-de-uso": {
-"date": "2026-10-16",
-"hash": "64e6a27cc48ced4f"
+"date": "2026-11-30",
+"hash": "e3fb15b0ea99bd17"
 },
 "https://tokensave.app/es/blog/gemini-4-argon-precio-api": {
 "date": "2026-10-16",
@@ -468,56 +468,56 @@
 "hash": "a4bffb3f793b134d"
 },
 "https://tokensave.app/gemini-token-counter": {
-"date": "2026-10-21",
-"hash": "538939c7c9d2af91"
+"date": "2026-11-30",
+"hash": "80943c8c4f4b3276"
 },
 "https://tokensave.app/he/": {
 "date": "2026-10-21",
 "hash": "7fa886638aa0db46"
 },
 "https://tokensave.app/image": {
-"date": "2026-10-09",
-"hash": "ee3232e6d5a2b2a5"
+"date": "2026-11-30",
+"hash": "271b58b8f06ef8fa"
 },
 "https://tokensave.app/ja/": {
-"date": "2026-10-21",
-"hash": "8bf75c304825e961"
+"date": "2026-11-30",
+"hash": "e6ebd5eae00389ac"
 },
 "https://tokensave.app/ja/agents": {
-"date": "2026-10-03",
-"hash": "625811334bcb9764"
+"date": "2026-11-30",
+"hash": "585aeeb80bb7c647"
 },
 "https://tokensave.app/ja/ai-game-cost-calculator": {
-"date": "2026-10-23",
-"hash": "4308ce63d59c7cc8"
+"date": "2026-11-30",
+"hash": "316fa371bc028a84"
 },
 "https://tokensave.app/ja/blog/": {
-"date": "2026-10-25",
-"hash": "40a6c6b54a23cd0e"
+"date": "2026-11-30",
+"hash": "7bc273de5d2d2176"
 },
 "https://tokensave.app/ja/blog/ai-game-tsukurikata": {
 "date": "2026-10-16",
 "hash": "92c2c1ecce8e6eb8"
 },
 "https://tokensave.app/ja/blog/ai-site-osusume": {
-"date": "2026-10-16",
-"hash": "41621c82e0b0f5a8"
+"date": "2026-11-30",
+"hash": "1413d4d09d66c032"
 },
 "https://tokensave.app/ja/blog/chatgpt-muryou-yuuryou-chigai": {
 "date": "2026-10-16",
 "hash": "7baf3e0458712907"
 },
 "https://tokensave.app/ja/blog/chatgpt-pro-ryokin-hikaku": {
-"date": "2026-10-16",
-"hash": "7d3efd34cf75ee04"
+"date": "2026-11-30",
+"hash": "2b655a733dab3d9a"
 },
 "https://tokensave.app/ja/blog/chatgpt-shiyouryou-jougen": {
-"date": "2026-10-20",
-"hash": "dd432f5b207c2b7c"
+"date": "2026-11-30",
+"hash": "ac6140cb3bb1a60c"
 },
 "https://tokensave.app/ja/blog/claude-code-cache-1jikan": {
-"date": "2026-10-20",
-"hash": "0f05f6aefe1102a5"
+"date": "2026-11-30",
+"hash": "a793e5f6ca9d9a30"
 },
 "https://tokensave.app/ja/blog/claude-code-ryoukin": {
 "date": "2026-10-23",
@@ -536,12 +536,12 @@
 "hash": "a7bfee5687fc9c9a"
 },
 "https://tokensave.app/ja/blog/claude-haiku-vs-opus": {
-"date": "2026-10-25",
-"hash": "d07dc778190d463a"
+"date": "2026-11-30",
+"hash": "de0f4b83be61f121"
 },
 "https://tokensave.app/ja/blog/claude-nihongo-token": {
-"date": "2026-10-16",
-"hash": "280e0c85f46ba947"
+"date": "2026-11-30",
+"hash": "762bbcf7b1897fef"
 },
 "https://tokensave.app/ja/blog/claude-opus-5-5-effort": {
 "date": "2026-10-23",
@@ -592,12 +592,12 @@
 "hash": "12615e4b41f80fe1"
 },
 "https://tokensave.app/ja/blog/nano-banana-ryoukin": {
-"date": "2026-10-16",
-"hash": "13d90f99ca40bdfd"
+"date": "2026-11-30",
+"hash": "2524f695678923a8"
 },
 "https://tokensave.app/ja/blog/nihongo-tokens-gpt": {
-"date": "2026-10-16",
-"hash": "b39ed7725565ad84"
+"date": "2026-11-30",
+"hash": "0c3965482aa8fbd3"
 },
 "https://tokensave.app/ja/blog/roblox-game-tsukurikata": {
 "date": "2026-10-16",
@@ -608,20 +608,20 @@
 "hash": "6d837ee5e0a50365"
 },
 "https://tokensave.app/ja/blog/veo-3-1-ryoukin": {
-"date": "2026-10-16",
-"hash": "0b6fa54f6113c697"
+"date": "2026-11-30",
+"hash": "d7034ac5dddfdcfb"
 },
 "https://tokensave.app/ja/blog/vibe-coding-game-shoshinsha": {
 "date": "2026-10-16",
 "hash": "af11c4907af4a9b8"
 },
 "https://tokensave.app/ja/claude-code-usage": {
-"date": "2026-11-18",
-"hash": "2bf863e8fd54ca3a"
+"date": "2026-11-30",
+"hash": "206800c009dc77ea"
 },
 "https://tokensave.app/ja/claude-token-counter": {
-"date": "2026-11-10",
-"hash": "73537735381bc639"
+"date": "2026-11-30",
+"hash": "e0972a33a3e8b8d0"
 },
 "https://tokensave.app/ja/image": {
 "date": "2026-10-09",
@@ -632,56 +632,56 @@
 "hash": "aa93268474e9caf2"
 },
 "https://tokensave.app/ja/token-moji-henkan": {
-"date": "2026-10-20",
-"hash": "050a5609cb0abd6b"
+"date": "2026-11-30",
+"hash": "ab6a87a4ab387599"
 },
 "https://tokensave.app/ja/video": {
 "date": "2026-10-09",
 "hash": "8650241b9c279633"
 },
 "https://tokensave.app/ko/": {
-"date": "2026-10-21",
-"hash": "7c3930af84b2aa66"
+"date": "2026-11-30",
+"hash": "2e232ba3d1e64442"
 },
 "https://tokensave.app/ko/agents": {
-"date": "2026-10-11",
-"hash": "587e504a4584e68a"
+"date": "2026-11-30",
+"hash": "3f133460a9107fce"
 },
 "https://tokensave.app/ko/ai-game-cost-calculator": {
-"date": "2026-10-23",
-"hash": "f2038735cefc768c"
+"date": "2026-11-30",
+"hash": "8a6aca3d6fa243a9"
 },
 "https://tokensave.app/ko/blog/": {
-"date": "2026-10-30",
-"hash": "a97f35dc7785f133"
+"date": "2026-11-30",
+"hash": "4dc1eb77fd6163ab"
 },
 "https://tokensave.app/ko/blog/chatgpt-muryo-yuryo-chai": {
-"date": "2026-10-16",
-"hash": "b314c7c39aa704ba"
+"date": "2026-11-30",
+"hash": "b56e0255000092fd"
 },
 "https://tokensave.app/ko/blog/chatgpt-pro-vs-claude-max": {
-"date": "2026-10-16",
-"hash": "b84a2b056bde9670"
+"date": "2026-11-30",
+"hash": "f089413716856441"
 },
 "https://tokensave.app/ko/blog/chatgpt-pro-yogeumje-bigyo": {
-"date": "2026-10-20",
-"hash": "afabaa45f5995445"
+"date": "2026-11-30",
+"hash": "3b4494fedef6b670"
 },
 "https://tokensave.app/ko/blog/chatgpt-sayongnyang-hando": {
-"date": "2026-10-20",
-"hash": "9b0eaeebde34a5a0"
+"date": "2026-11-30",
+"hash": "f439edeebbc4186d"
 },
 "https://tokensave.app/ko/blog/claude-api-gagyeok": {
 "date": "2026-10-23",
 "hash": "28d2f7a1ceecea73"
 },
 "https://tokensave.app/ko/blog/claude-code-cache-1sigan": {
-"date": "2026-10-20",
-"hash": "086dd77c5abfecbf"
+"date": "2026-11-30",
+"hash": "3ec196b48185927d"
 },
 "https://tokensave.app/ko/blog/claude-code-edge-case-prompt": {
-"date": "2026-10-30",
-"hash": "306ea14eea4f68d7"
+"date": "2026-11-30",
+"hash": "980c5121e0c61979"
 },
 "https://tokensave.app/ko/blog/claude-code-sayongbeop": {
 "date": "2026-10-16",
@@ -700,16 +700,16 @@
 "hash": "1409f84a325b87c6"
 },
 "https://tokensave.app/ko/blog/claude-code-yogeum": {
-"date": "2026-10-23",
-"hash": "35dd7364e7e26593"
+"date": "2026-11-30",
+"hash": "4c4abc253757feba"
 },
 "https://tokensave.app/ko/blog/claude-haiku-vs-opus": {
-"date": "2026-10-25",
-"hash": "5705523cf5dec282"
+"date": "2026-11-30",
+"hash": "82e5e4dd056ea8cd"
 },
 "https://tokensave.app/ko/blog/claude-hangugeo-token": {
-"date": "2026-10-19",
-"hash": "88b4873bb1fc302f"
+"date": "2026-11-30",
+"hash": "75f249f2f5cdeeff"
 },
 "https://tokensave.app/ko/blog/claude-opus-5-5-effort": {
 "date": "2026-10-23",
@@ -728,52 +728,52 @@
 "hash": "3f28857f144974bb"
 },
 "https://tokensave.app/ko/blog/claude-yogeumje": {
-"date": "2026-10-23",
-"hash": "c5936d0b682890e8"
+"date": "2026-11-30",
+"hash": "033a454e1ea128de"
 },
 "https://tokensave.app/ko/blog/codex-sayongnyang-hando": {
-"date": "2026-10-16",
-"hash": "03632563c31fdeb1"
+"date": "2026-11-30",
+"hash": "85ed0d9baef8483b"
 },
 "https://tokensave.app/ko/blog/codex-yogeum": {
-"date": "2026-10-23",
-"hash": "96beeefce93fb08e"
+"date": "2026-11-30",
+"hash": "8bb73776e2517ff0"
 },
 "https://tokensave.app/ko/blog/cursor-pricing": {
-"date": "2026-10-23",
-"hash": "6b120e5c645d4935"
+"date": "2026-11-30",
+"hash": "a3c7623d782085e0"
 },
 "https://tokensave.app/ko/blog/gemini-4-argon-api-gagyeok": {
-"date": "2026-10-16",
-"hash": "92fa407a1f6d536f"
+"date": "2026-11-30",
+"hash": "a03198023b03b94e"
 },
 "https://tokensave.app/ko/blog/gemini-yogeumje-gaepyeon": {
-"date": "2026-10-16",
-"hash": "a50b37f582f037c8"
+"date": "2026-11-30",
+"hash": "c049d08e4cc8ebe1"
 },
 "https://tokensave.app/ko/blog/google-play-bigonggae-teseuteu-14il": {
 "date": "2026-10-16",
 "hash": "50175f64970452a9"
 },
 "https://tokensave.app/ko/blog/gpt-6-1-sol-ultrafast-gagyeok": {
-"date": "2026-10-16",
-"hash": "b165015a148fc07d"
+"date": "2026-11-30",
+"hash": "b8f9f951da25784d"
 },
 "https://tokensave.app/ko/blog/indie-game-gaebal-biyong": {
-"date": "2026-10-16",
-"hash": "78095d8513ca35ad"
+"date": "2026-11-30",
+"hash": "f4aab1e5bd6de1f8"
 },
 "https://tokensave.app/ko/blog/korean-tokens-gpt": {
-"date": "2026-10-16",
-"hash": "1f89851bb3542b83"
+"date": "2026-11-30",
+"hash": "df60d0bc5c08baa5"
 },
 "https://tokensave.app/ko/blog/muse-spark-1-3-api-gagyeok": {
 "date": "2026-10-23",
 "hash": "2822b4c02993002b"
 },
 "https://tokensave.app/ko/blog/nano-banana-gagyeok": {
-"date": "2026-10-16",
-"hash": "82312b2062d118fa"
+"date": "2026-11-30",
+"hash": "b7d791a48da1d851"
 },
 "https://tokensave.app/ko/blog/roblox-game-mandeulgi": {
 "date": "2026-10-16",
@@ -784,20 +784,20 @@
 "hash": "fd1a9667c64690a7"
 },
 "https://tokensave.app/ko/blog/veo-3-1-gagyeok": {
-"date": "2026-10-16",
-"hash": "1addc1b19f61a235"
+"date": "2026-11-30",
+"hash": "71d04d960d04ee2f"
 },
 "https://tokensave.app/ko/blog/vibe-coding-game-mandeulgi": {
 "date": "2026-10-16",
 "hash": "d6a8591bc52467b5"
 },
 "https://tokensave.app/ko/claude-code-usage": {
-"date": "2026-11-18",
-"hash": "f207daca9e6c573b"
+"date": "2026-11-30",
+"hash": "50cd0fb48007249b"
 },
 "https://tokensave.app/ko/claude-token-counter": {
-"date": "2026-11-10",
-"hash": "644b0a83bf225451"
+"date": "2026-11-30",
+"hash": "946020f284cd94d2"
 },
 "https://tokensave.app/ko/image": {
 "date": "2026-10-11",
@@ -812,8 +812,8 @@
 "hash": "036d4c801cef1f8f"
 },
 "https://tokensave.app/languages": {
-"date": "2026-10-09",
-"hash": "19dd69d7fe5f578e"
+"date": "2026-11-30",
+"hash": "3cb8e5d5d2bb22eb"
 },
 "https://tokensave.app/nl/": {
 "date": "2026-10-21",
@@ -828,28 +828,28 @@
 "hash": "e02ae5cb90a275e3"
 },
 "https://tokensave.app/openai-token-counter": {
-"date": "2026-11-18",
-"hash": "22f2fe76df821215"
+"date": "2026-11-30",
+"hash": "b7f29e32a2286cb3"
 },
 "https://tokensave.app/pl/": {
 "date": "2026-10-21",
 "hash": "3431f1b71a01f33d"
 },
 "https://tokensave.app/plans": {
-"date": "2026-10-21",
-"hash": "1830ff78455e2224"
+"date": "2026-11-30",
+"hash": "1b6fadd51de5ccab"
 },
 "https://tokensave.app/press": {
 "date": "2026-10-02",
 "hash": "2edc32ad79e8b9b1"
 },
 "https://tokensave.app/press/": {
-"date": "2026-10-02",
-"hash": "2edc32ad79e8b9b1"
+"date": "2026-11-30",
+"hash": "affa6826a5aebb6e"
 },
 "https://tokensave.app/privacy": {
-"date": "2026-10-02",
-"hash": "d683041e45bc294e"
+"date": "2026-11-30",
+"hash": "b15a4c0ce44650cc"
 },
 "https://tokensave.app/pt/": {
 "date": "2026-10-21",
@@ -876,12 +876,12 @@
 "hash": "b7391de109f02c0d"
 },
 "https://tokensave.app/terms": {
-"date": "2026-10-02",
-"hash": "78781a78093b58ed"
+"date": "2026-11-30",
+"hash": "74df39efbe713ff0"
 },
 "https://tokensave.app/tokens-to-words": {
-"date": "2026-10-20",
-"hash": "a8a16b9aaad45711"
+"date": "2026-11-30",
+"hash": "d6950f5e8d4eb0d2"
 },
 "https://tokensave.app/tr/": {
 "date": "2026-10-21",
@@ -900,16 +900,16 @@
 "hash": "21e8261db859f168"
 },
 "https://tokensave.app/tr/blog/chatgpt-go-vs-plus": {
-"date": "2026-10-16",
-"hash": "dd6854b7baca69d9"
+"date": "2026-11-30",
+"hash": "05891e210e332c3d"
 },
 "https://tokensave.app/tr/blog/chatgpt-pro-100-200-500-fiyat": {
 "date": "2026-10-16",
 "hash": "4e80213c541341dd"
 },
 "https://tokensave.app/tr/blog/chatgpt-ucretsiz-mi-ucretli-mi": {
-"date": "2026-10-16",
-"hash": "3bf18c59c579661d"
+"date": "2026-11-30",
+"hash": "39f90095e3764f21"
 },
 "https://tokensave.app/tr/blog/claude-code-kullanim-takibi": {
 "date": "2026-10-16",
@@ -964,16 +964,16 @@
 "hash": "4b471491bf78328f"
 },
 "https://tokensave.app/video": {
-"date": "2026-10-09",
-"hash": "8fc2c542f0d35ce0"
+"date": "2026-11-30",
+"hash": "9f33554b40eb6a67"
 },
 "https://tokensave.app/zh-cn/": {
 "date": "2026-10-21",
 "hash": "e41f476f7c8c96c0"
 },
 "https://tokensave.app/zh-cn/ai-game-cost-calculator": {
-"date": "2026-10-23",
-"hash": "b0b313e0e86c46f9"
+"date": "2026-11-30",
+"hash": "6871863f0a097d2d"
 },
 "https://tokensave.app/zh-cn/video": {
 "date": "2026-10-09",
