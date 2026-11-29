@@ -124,3 +124,62 @@ if (localCode && FX[localCode] && document.body.dataset.fx !== 'off') {
     h1.insertAdjacentElement('afterend', chip);
   }
 }
+
+// GameShipKit side banner (2026-11-30): our sister site for game devs. Wide screens only (the side
+// margin is empty there), one per page, closable for 7 days. Not shown inside iframes or on print.
+(() => {
+  try {
+    if (window.top !== window || window.innerWidth < 1280) return;
+    const key = 'ts_gsk_banner_closed';
+    try { const t = +localStorage.getItem(key); if (t && Date.now() - t < 7 * 864e5) return; } catch (_) {}
+    const lang = (document.documentElement.lang || 'en').toLowerCase();
+    const txt = lang.startsWith('ko') ? ['인디 게임 만드시나요?', '픽셀 캐릭터·타일셋·이펙트·리깅까지 브라우저에서 바로 쓰는 무료 게임 개발 도구', '도구 보기']
+      : lang.startsWith('ja') ? ['インディーゲームを作っていますか？', 'ピクセルキャラ・タイルセット・エフェクト・リギングをブラウザで使える無料のゲーム開発ツール', 'ツールを見る']
+      : ['Making an indie game?', 'Free browser tools for game devs: pixel characters, tilesets, VFX, rigging and more.', 'Browse the tools'];
+    const url = 'https://gameshipkit.com/?utm_source=tokensave&utm_medium=side_banner&utm_campaign=' + encodeURIComponent(lang);
+    const box = document.createElement('aside');
+    box.setAttribute('aria-label', 'GameShipKit');
+    box.className = 'ts-gsk';
+    box.innerHTML = `<style>
+.ts-gsk{position:fixed;right:20px;top:50%;transform:translateY(-50%);width:184px;z-index:40;background:#18181b;border:1px solid #3f3f46;border-radius:14px;padding:12px;color:#e4e4e7;font:13px/1.45 system-ui,sans-serif;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.ts-gsk a{color:inherit;text-decoration:none;display:block}
+.ts-gsk img{width:100%;height:auto;border-radius:8px;background:#0f0f12;image-rendering:pixelated;display:block}
+.ts-gsk .t{font-weight:600;margin:10px 0 4px;color:#fafafa}
+.ts-gsk .d{color:#a1a1aa;font-size:12px}
+.ts-gsk .b{margin-top:10px;background:#7c3aed;color:#fff;text-align:center;border-radius:8px;padding:7px 0;font-weight:600}
+.ts-gsk .b:hover{background:#6d28d9}
+.ts-gsk .x{position:absolute;top:2px;right:6px;background:none;border:0;color:#71717a;font-size:16px;cursor:pointer;padding:2px 4px}
+.ts-gsk .x:hover{color:#e4e4e7}
+.ts-gsk .s{margin-top:6px;font-size:10px;color:#71717a;text-align:center}
+@media print{.ts-gsk{display:none}}
+</style>
+<button class="x" type="button" aria-label="Close">×</button>
+<a href="${url}" target="_blank" rel="noopener">
+<img src="https://gameshipkit.com/social-kit/monsters-horde.gif" alt="Pixel monsters made with GameShipKit" width="160" height="160" loading="lazy">
+<div class="t">${txt[0]}</div><div class="d">${txt[1]}</div><div class="b">${txt[2]} →</div></a>
+<div class="s">GameShipKit · ${lang.startsWith('ko') ? '같은 제작자' : lang.startsWith('ja') ? '同じ作者のサイト' : 'from the maker of TokenSave'}</div>`;
+    box.querySelector('.x').addEventListener('click', () => {
+      box.remove();
+      try { localStorage.setItem(key, String(Date.now())); } catch (_) {}
+      window.tsEvent && tsEvent('gsk_banner_close');
+    });
+    box.querySelector('a').addEventListener('click', () => { window.tsEvent && tsEvent('gsk_banner_click'); });
+    // Only where the side margin is really empty: measure the page's widest block, not the window.
+    const fits = () => {
+      // Nothing of the page may sit in the strip the banner covers (its height, plus a 24px gap on the left).
+      box.style.display = ''; box.style.visibility = 'hidden';
+      const br = box.getBoundingClientRect(); box.style.visibility = '';
+      const left = br.left - 24;
+      for (const el of document.body.querySelectorAll('main *, article, section, form, table, .rounded-2xl, .rounded-xl, button, select, input, textarea')) {
+        if (box.contains(el)) continue;
+        const cs = getComputedStyle(el); if (cs.position === 'fixed' || cs.display === 'none') continue;
+        const r = el.getBoundingClientRect();
+        if (r.width && r.width < window.innerWidth - 40 && r.right > left && r.bottom > br.top && r.top < br.bottom) return false;
+      }
+      return true;
+    };
+    const place = () => { box.style.display = fits() ? '' : 'none'; };
+    const add = () => { document.body.appendChild(box); place(); window.addEventListener('resize', place); let t = 0; window.addEventListener('scroll', () => { if (!t) t = setTimeout(() => { t = 0; place(); }, 250); }, { passive: true }); };
+    document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', add) : add();
+  } catch (_) {}
+})();
