@@ -266,7 +266,7 @@ VIEW_IN = {(slug or "en"): SITE[tag]["viewIn"] for slug, tag, *_ in LANGS}
 
 # Language menu: the 12 biggest languages, the current one if it is not among them, then "More languages…" (/languages).
 # data-all keeps every language's URL so the browser-language suggestion still works for all 41.
-TOP_LANGS = ["", "zh-cn", "es", "hi", "ar", "pt", "fr", "de", "ja", "ru", "ko", "id"]
+TOP_LANGS = ["", "ko", "ja", "zh-cn", "zh-tw", "es", "pt", "ru", "uk", "pl"]  # 2026-11-30: every language the site still has
 
 def lang_menu(cur_slug, tag, url_of):
     native = {sl: nat for sl, _, nat, _, _ in LANGS}
@@ -1177,5 +1177,39 @@ def thin_noindex():
                   if os.path.exists(os.path.join(DIST, p.strip("/") + ".html")) or os.path.exists(os.path.join(DIST, p.strip("/"), "index.html")))
         + "</urlset>\n")
 
+# 2026-11-30: languages with almost no visits (GA4 2026-09-01..11-29, under 15 page views in 3 months) are no
+# longer published, to cut thin machine-translated pages. Their pages are still generated, then removed here so the
+# old URLs return 404; every remaining link, hreflang, menu option and sitemap entry pointing at them is taken out.
+DROPPED_LANGS = "de fr it tr ar fa hi id vi th nl bn ur fil cs sv he el ro hu da fi no sk mr gu kn ml ta te pa".split()
+
+def drop_langs():
+    import shutil, glob
+    alt = "|".join(DROPPED_LANGS)
+    for l in DROPPED_LANGS:
+        shutil.rmtree(os.path.join(DIST, l), ignore_errors=True)
+        if os.path.exists(os.path.join(DIST, l + ".html")):
+            os.remove(os.path.join(DIST, l + ".html"))
+    href = r'(?:' + re.escape(BASE) + r')?/(?:' + alt + r')(?:/[^"]*)?'
+    link_re = re.compile(r'[ \t]*<link rel="alternate" hreflang="[^"]+" href="' + href + r'" />\n')
+    opt_re = re.compile(r'[ \t]*<option value="[^"]*" data-code="(?:' + alt + r')"[^>]*>[^<]*</option>\n')
+    a_re = re.compile(r'<a\b[^>]*\bhref="' + href + r'"[^>]*>(.*?)</a>', re.S)
+    all_re = re.compile(r'&quot;(?:' + alt + r')&quot;: &quot;[^&]*&quot;(?:, )?')
+    for fp in glob.glob(os.path.join(DIST, "**", "*.html"), recursive=True):
+        html = open(fp, encoding="utf-8").read()
+        new = link_re.sub("", html)
+        new = opt_re.sub("", new)
+        new = a_re.sub(lambda m: m.group(1), new)
+        new = all_re.sub("", new).replace(", }", "}")
+        if os.path.basename(fp) == "languages.html":  # unlinked cards keep their ratio but lose the "Details" label
+            new = new.replace("</span>Details →</span></li>", "</span></span></li>")
+        if new != html:
+            open(fp, "w", encoding="utf-8").write(new)
+    sm_path = os.path.join(DIST, "sitemap.xml")
+    sm = open(sm_path, encoding="utf-8").read()
+    sm = re.sub(r'\n  <url>\n    <loc>' + href + r'</loc>.*?\n  </url>', "", sm, flags=re.S)
+    sm = re.sub(r'\n    <xhtml:link rel="alternate" hreflang="[^"]+" href="' + href + r'"/>', "", sm)
+    open(sm_path, "w", encoding="utf-8").write(sm)
+
 if __name__ == "__main__":
     build()
+    drop_langs()
