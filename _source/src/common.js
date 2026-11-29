@@ -133,9 +133,17 @@ if (localCode && FX[localCode] && document.body.dataset.fx !== 'off') {
     const key = 'ts_gsk_banner_closed';
     try { const t = +localStorage.getItem(key); if (t && Date.now() - t < 7 * 864e5) return; } catch (_) {}
     const lang = (document.documentElement.lang || 'en').toLowerCase();
-    const txt = lang.startsWith('ko') ? ['인디 게임 만드시나요?', '픽셀 캐릭터·타일셋·이펙트·리깅까지 브라우저에서 바로 쓰는 무료 게임 개발 도구', '도구 보기']
-      : lang.startsWith('ja') ? ['インディーゲームを作っていますか？', 'ピクセルキャラ・タイルセット・エフェクト・リギングをブラウザで使える無料のゲーム開発ツール', 'ツールを見る']
-      : ['Making an indie game?', 'Free browser tools for game devs: pixel characters, tilesets, VFX, rigging and more.', 'Browse the tools'];
+    // [title, description, button, footer] per language; anything else gets English.
+    const TXT = {
+      ko: ['인디 게임 만드시나요?', '픽셀 캐릭터·타일셋·이펙트·리깅까지 브라우저에서 바로 쓰는 무료 게임 개발 도구', '도구 보기', '같은 제작자'],
+      ja: ['インディーゲームを作っていますか？', 'ピクセルキャラ・タイルセット・エフェクト・リギングをブラウザで使える無料のゲーム開発ツール', 'ツールを見る', '同じ作者のサイト'],
+      'zh-cn': ['在做独立游戏吗？', '像素角色、瓦片集、特效、骨骼动画，在浏览器里直接用的免费游戏开发工具', '查看工具', '同一作者的网站'],
+      'zh-tw': ['在做獨立遊戲嗎？', '像素角色、圖塊集、特效、骨架動畫，在瀏覽器裡直接用的免費遊戲開發工具', '查看工具', '同一作者的網站'],
+      es: ['¿Haces un juego indie?', 'Herramientas gratis en el navegador para crear juegos: personajes pixel art, tilesets, efectos, rigging y más.', 'Ver herramientas', 'del creador de TokenSave'],
+      pt: ['Fazendo um jogo indie?', 'Ferramentas grátis no navegador para criar jogos: personagens pixel art, tilesets, efeitos, rigging e mais.', 'Ver ferramentas', 'do criador do TokenSave'],
+      en: ['Making an indie game?', 'Free browser tools for game devs: pixel characters, tilesets, VFX, rigging and more.', 'Browse the tools', 'from the maker of TokenSave'],
+    };
+    const txt = TXT[lang] || TXT[lang.split('-')[0]] || (lang.startsWith('zh') ? TXT['zh-cn'] : TXT.en);
     const url = 'https://gameshipkit.com/?utm_source=tokensave&utm_medium=side_banner&utm_campaign=' + encodeURIComponent(lang);
     const box = document.createElement('aside');
     box.setAttribute('aria-label', 'GameShipKit');
@@ -157,7 +165,7 @@ if (localCode && FX[localCode] && document.body.dataset.fx !== 'off') {
 <a href="${url}" target="_blank" rel="noopener">
 <img src="https://gameshipkit.com/social-kit/monsters-horde.gif" alt="Pixel monsters made with GameShipKit" width="160" height="160" loading="lazy">
 <div class="t">${txt[0]}</div><div class="d">${txt[1]}</div><div class="b">${txt[2]} →</div></a>
-<div class="s">GameShipKit · ${lang.startsWith('ko') ? '같은 제작자' : lang.startsWith('ja') ? '同じ作者のサイト' : 'from the maker of TokenSave'}</div>`;
+<div class="s">GameShipKit · ${txt[3]}</div>`;
     box.querySelector('.x').addEventListener('click', () => {
       box.remove();
       try { localStorage.setItem(key, String(Date.now())); } catch (_) {}
