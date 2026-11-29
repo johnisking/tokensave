@@ -129,7 +129,7 @@ if (localCode && FX[localCode] && document.body.dataset.fx !== 'off') {
 // margin is empty there), one per page, closable for 7 days. Not shown inside iframes or on print.
 (() => {
   try {
-    if (window.top !== window || window.innerWidth < 1280) return;
+    if (window.top !== window) return;
     const key = 'ts_gsk_banner_closed';
     try { const t = +localStorage.getItem(key); if (t && Date.now() - t < 7 * 864e5) return; } catch (_) {}
     const lang = (document.documentElement.lang || 'en').toLowerCase();
@@ -159,12 +159,18 @@ if (localCode && FX[localCode] && document.body.dataset.fx !== 'off') {
 .ts-gsk .x{position:absolute;top:2px;right:6px;background:none;border:0;color:#71717a;font-size:16px;cursor:pointer;padding:2px 4px}
 .ts-gsk .x:hover{color:#e4e4e7}
 .ts-gsk .s{margin-top:6px;font-size:10px;color:#71717a;text-align:center}
+.ts-gsk.in{position:static;transform:none;width:auto;max-width:560px;margin:24px auto;display:flex;gap:12px;align-items:center;box-shadow:none;padding:12px 30px 12px 12px}
+.ts-gsk.in a{display:flex;gap:12px;align-items:center;flex:1;min-width:0}
+.ts-gsk.in img{width:72px;height:72px;flex:none;object-fit:cover}
+.ts-gsk.in .t{margin:0 0 2px}
+.ts-gsk.in .b{display:inline-block;margin-top:6px;padding:4px 10px;font-size:12px}
+.ts-gsk.in .s{display:none}
 @media print{.ts-gsk{display:none}}
 </style>
 <button class="x" type="button" aria-label="Close">×</button>
 <a href="${url}" target="_blank" rel="noopener">
 <img src="https://gameshipkit.com/social-kit/monsters-horde.gif" alt="Pixel monsters made with GameShipKit" width="160" height="160" loading="lazy">
-<div class="t">${txt[0]}</div><div class="d">${txt[1]}</div><div class="b">${txt[2]} →</div></a>
+<div class="w"><div class="t">${txt[0]}</div><div class="d">${txt[1]}</div><div class="b">${txt[2]} →</div></div></a>
 <div class="s">GameShipKit · ${txt[3]}</div>`;
     box.querySelector('.x').addEventListener('click', () => {
       box.remove();
@@ -187,7 +193,28 @@ if (localCode && FX[localCode] && document.body.dataset.fx !== 'off') {
       return true;
     };
     const place = () => { box.style.display = fits() ? '' : 'none'; };
-    const add = () => { document.body.appendChild(box); place(); window.addEventListener('resize', place); let t = 0; window.addEventListener('scroll', () => { if (!t) t = setTimeout(() => { t = 0; place(); }, 250); }, { passive: true }); };
+    // Wide screens with an empty side margin: fixed card on the right. Otherwise (phones, laptops, wide tool
+    // pages): one inline card in the middle of the article text, or at its top if the article is short.
+    const inline = () => {
+      const art = document.querySelector('article.prose-ts, .prose-ts');
+      if (!art) return;
+      box.classList.add('in'); box.style.display = '';
+      const ps = [...art.querySelectorAll(':scope > p')];
+      if (ps.length >= 4) ps[Math.floor(ps.length / 2) - 1].after(box);
+      else (art.querySelector(':scope > h1, :scope > header') || art.firstElementChild || art).after(box);
+    };
+    const add = () => {
+      if (window.innerWidth >= 1280) {
+        document.body.appendChild(box);
+        if (fits()) {
+          window.addEventListener('resize', place);
+          let t = 0; window.addEventListener('scroll', () => { if (!t) t = setTimeout(() => { t = 0; place(); }, 250); }, { passive: true });
+          return;
+        }
+        box.remove();
+      }
+      inline();
+    };
     document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', add) : add();
   } catch (_) {}
 })();
