@@ -112,8 +112,8 @@
 "hash": "c9583aec33d78dac"
 },
 "https://tokensave.app/blog/gemini-4-argon-api-pricing": {
-"date": "2026-12-01",
-"hash": "29a4d3360e2d193b"
+"date": "2026-12-02",
+"hash": "4d267157302819f3"
 },
 "https://tokensave.app/blog/github-copilot-pricing": {
 "date": "2026-10-23",
@@ -128,8 +128,8 @@
 "hash": "65339ebff18bdda9"
 },
 "https://tokensave.app/blog/gpt-6-api-pricing": {
-"date": "2026-12-01",
-"hash": "5e1c96693fbfdce6"
+"date": "2026-12-02",
+"hash": "10f78d58a9751583"
 },
 "https://tokensave.app/blog/grok-api-pricing": {
 "date": "2026-11-30",
@@ -156,8 +156,8 @@
 "hash": "c7759abe7d39ac1f"
 },
 "https://tokensave.app/blog/llm-api-pricing-comparison": {
-"date": "2026-12-01",
-"hash": "534941dbdd959d5f"
+"date": "2026-12-02",
+"hash": "78c264bad450804e"
 },
 "https://tokensave.app/blog/muse-spark-1-3-api-pricing": {
 "date": "2026-11-30",
@@ -188,8 +188,8 @@
 "hash": "302d048693e92b0e"
 },
 "https://tokensave.app/claude-token-counter": {
-"date": "2026-12-01",
-"hash": "671782643dc2290c"
+"date": "2026-12-02",
+"hash": "76ccc78fe16ca873"
 },
 "https://tokensave.app/compare/": {
 "date": "2026-11-10",
@@ -212,32 +212,32 @@
 "hash": "a5f6b469f61e8efe"
 },
 "https://tokensave.app/compare/gpt-6-2-astra-vs-claude-fable-5-2": {
-"date": "2026-12-01",
-"hash": "425f3a21fdbb560f"
+"date": "2026-12-02",
+"hash": "093e80f41b449649"
 },
 "https://tokensave.app/compare/gpt-6-2-astra-vs-claude-opus-5-5": {
-"date": "2026-12-01",
-"hash": "1eef8b93c8e96b5f"
+"date": "2026-12-02",
+"hash": "24c4269491a1bd66"
 },
 "https://tokensave.app/compare/gpt-6-2-astra-vs-gemini-4-argon": {
-"date": "2026-12-01",
-"hash": "8aa2c02da7c9f290"
+"date": "2026-12-02",
+"hash": "39593d1ec5976ab7"
 },
 "https://tokensave.app/compare/gpt-6-2-sol-vs-claude-sonnet-5-5": {
-"date": "2026-12-01",
-"hash": "55812fd1a6b29525"
+"date": "2026-12-02",
+"hash": "c1808d61cdab685d"
 },
 "https://tokensave.app/compare/gpt-6-astra-vs-claude-fable-5-2": {
 "date": "2026-11-10",
 "hash": "6cf474a77320a283"
 },
 "https://tokensave.app/compare/gpt-6-astra-vs-gpt-6-2-astra": {
-"date": "2026-12-01",
-"hash": "6854e7b684b1b03b"
+"date": "2026-12-02",
+"hash": "c488c10661f56638"
 },
 "https://tokensave.app/compare/gpt-6-luna-vs-claude-haiku-4-5": {
-"date": "2026-12-01",
-"hash": "edaf634e076737af"
+"date": "2026-12-02",
+"hash": "c017c81ad7b90bfc"
 },
 "https://tokensave.app/compare/gpt-6-sol-vs-gpt-6-astra": {
 "date": "2026-11-10",
@@ -468,8 +468,8 @@
 "hash": "a4bffb3f793b134d"
 },
 "https://tokensave.app/gemini-token-counter": {
-"date": "2026-12-01",
-"hash": "d7ed78128fbd3650"
+"date": "2026-12-02",
+"hash": "38f9eaa114567035"
 },
 "https://tokensave.app/he/": {
 "date": "2026-10-21",
@@ -620,8 +620,8 @@
 "hash": "206800c009dc77ea"
 },
 "https://tokensave.app/ja/claude-token-counter": {
-"date": "2026-12-01",
-"hash": "92a4ab24198f909f"
+"date": "2026-12-02",
+"hash": "1eefdf426917b317"
 },
 "https://tokensave.app/ja/image": {
 "date": "2026-10-09",
@@ -744,8 +744,8 @@
 "hash": "a3c7623d782085e0"
 },
 "https://tokensave.app/ko/blog/gemini-4-argon-api-gagyeok": {
-"date": "2026-12-01",
-"hash": "608c1989e7c34b2c"
+"date": "2026-12-02",
+"hash": "233b35f354c331fb"
 },
 "https://tokensave.app/ko/blog/gemini-yogeumje-gaepyeon": {
 "date": "2026-11-30",
@@ -796,8 +796,8 @@
 "hash": "50cd0fb48007249b"
 },
 "https://tokensave.app/ko/claude-token-counter": {
-"date": "2026-12-01",
-"hash": "70c8455e3d7ef670"
+"date": "2026-12-02",
+"hash": "48a4cbd1d3827e40"
 },
 "https://tokensave.app/ko/image": {
 "date": "2026-10-11",
@@ -828,8 +828,8 @@
 "hash": "e02ae5cb90a275e3"
 },
 "https://tokensave.app/openai-token-counter": {
-"date": "2026-12-01",
-"hash": "6371697cdfa665aa"
+"date": "2026-12-02",
+"hash": "4ff448f7e217c8b1"
 },
 "https://tokensave.app/pl/": {
 "date": "2026-10-21",

@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-01",
+  "checked": "2026-12-02",
   "source": "https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json",
   "models": {
     "gpt-6-2-astra": {
@@ -81,8 +81,8 @@
       "ctx": 1048576
     },
     "gpt-5-6": {
-      "in": 4.0,
-      "out": 20.0,
+      "in": 5.0,
+      "out": 30.0,
       "key": "gpt-5.6",
       "ctx": 922000
     },
