@@ -1,5 +1,5 @@
 // TokenSave — AI Image Cost Calculator page (tokensave.app/image)
-// Prices: USD per generated image, checked 2026-11-23.
+// Prices: USD per generated image, checked 2026-12-07.
 //   official = the model maker's own API pricing page
 //   runway   = Runway API pricing page (1 credit = $0.01)
 // Sources:

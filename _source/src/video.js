@@ -1,11 +1,11 @@
 // TokenSave — AI Video Cost Calculator page (tokensave.app/video)
-// Prices: USD list prices, checked 2026-11-23.
+// Prices: USD list prices, checked 2026-12-07.
 //   official = the model maker's own API pricing page
 //   runway   = Runway API pricing page (1 credit = $0.01), used where the maker has no public per-second API price
 // Sources:
 //   Veo 3.1 ........ ai.google.dev/gemini-api/docs/pricing (audio included by default)
 //   Kling .......... kling.ai/document-api/pricing/base/video.md (Kling 3.0: 1 unit = $0.14; Kling 4.0: 1 unit = $0.157)
-//   Runway, Seedance, Hailuo, Wan, HappyHorse, Gemini Omni Flash ... docs.dev.runwayml.com/guides/pricing
+//   Runway, Seedance, Hailuo, MiniMax H3 Max, Wan, HappyHorse, Gemini Omni Flash ... docs.dev.runwayml.com/guides/pricing
 //   Luma Ray 3.2 ... lumalabs.ai/api/pricing (billed per 5 s / 10 s clip)
 //   Grok Imagine ... docs.x.ai/developers/pricing (Imagine API)
 //   FLUX 3 Video ... bfl.ai/pricing (text/image-to-video; HD=720p, FHD=1080p, UHD=4K; audio included)
@@ -62,6 +62,8 @@ const MODELS = [
     p: { '480': both(0.07), '720': both(0.15) } },
   { name: 'Hailuo 3',           by: 'MiniMax',   src: 'runway',
     p: { '720': both(0.10, '768p'), '1080': both(0.15, '2K') } },
+  { name: 'MiniMax H3 Max',     by: 'MiniMax',   src: 'runway',
+    p: { '480': both(0.05), '720': both(0.08, '768p') } },
   { name: 'Wan 3.0',            by: 'Alibaba',   src: 'runway',
     p: { '480': both(0.05), '720': both(0.10), '1080': both(0.20) } },
   { name: 'Wan 3.0 Prime',      by: 'Alibaba',   src: 'runway',
