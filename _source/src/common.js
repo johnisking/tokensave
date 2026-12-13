@@ -133,15 +133,15 @@ if (localCode && FX[localCode] && document.body.dataset.fx !== 'off') {
     const key = 'ts_gsk_banner_closed';
     try { const t = +localStorage.getItem(key); if (t && Date.now() - t < 7 * 864e5) return; } catch (_) {}
     const lang = (document.documentElement.lang || 'en').toLowerCase();
-    // [title, description, button, footer] per language; anything else gets English.
+    // [title, description, button, footer, tool-count badge] per language; anything else gets English.
     const TXT = {
-      ko: ['인디 게임 만드시나요?', '픽셀 캐릭터·타일셋·이펙트·리깅까지 브라우저에서 바로 쓰는 무료 게임 개발 도구', '도구 보기', '같은 제작자'],
-      ja: ['インディーゲームを作っていますか？', 'ピクセルキャラ・タイルセット・エフェクト・リギングをブラウザで使える無料のゲーム開発ツール', 'ツールを見る', '同じ作者のサイト'],
-      'zh-cn': ['在做独立游戏吗？', '像素角色、瓦片集、特效、骨骼动画，在浏览器里直接用的免费游戏开发工具', '查看工具', '同一作者的网站'],
-      'zh-tw': ['在做獨立遊戲嗎？', '像素角色、圖塊集、特效、骨架動畫，在瀏覽器裡直接用的免費遊戲開發工具', '查看工具', '同一作者的網站'],
-      es: ['¿Haces un juego indie?', 'Herramientas gratis en el navegador para crear juegos: personajes pixel art, tilesets, efectos, rigging y más.', 'Ver herramientas', 'del creador de TokenSave'],
-      pt: ['Fazendo um jogo indie?', 'Ferramentas grátis no navegador para criar jogos: personagens pixel art, tilesets, efeitos, rigging e mais.', 'Ver ferramentas', 'do criador do TokenSave'],
-      en: ['Making an indie game?', 'Free browser tools for game devs: pixel characters, tilesets, VFX, rigging and more.', 'Browse the tools', 'from the maker of TokenSave'],
+      ko: ['인디 게임 만드시나요?', '픽셀 캐릭터·타일셋·이펙트·리깅까지 브라우저에서 바로 쓰는 무료 게임 개발 도구', '도구 보기', '같은 제작자', '135개 이상 무료 도구'],
+      ja: ['インディーゲームを作っていますか？', 'ピクセルキャラ・タイルセット・エフェクト・リギングをブラウザで使える無料のゲーム開発ツール', 'ツールを見る', '同じ作者のサイト', '135種類以上の無料ツール'],
+      'zh-cn': ['在做独立游戏吗？', '像素角色、瓦片集、特效、骨骼动画，在浏览器里直接用的免费游戏开发工具', '查看工具', '同一作者的网站', '135+ 款免费工具'],
+      'zh-tw': ['在做獨立遊戲嗎？', '像素角色、圖塊集、特效、骨架動畫，在瀏覽器裡直接用的免費遊戲開發工具', '查看工具', '同一作者的網站', '135+ 款免費工具'],
+      es: ['¿Haces un juego indie?', 'Herramientas gratis en el navegador para crear juegos: personajes pixel art, tilesets, efectos, rigging y más.', 'Ver herramientas', 'del creador de TokenSave', 'Más de 135 herramientas gratis'],
+      pt: ['Fazendo um jogo indie?', 'Ferramentas grátis no navegador para criar jogos: personagens pixel art, tilesets, efeitos, rigging e mais.', 'Ver ferramentas', 'do criador do TokenSave', 'Mais de 135 ferramentas grátis'],
+      en: ['Making an indie game?', 'Free browser tools for game devs: pixel characters, tilesets, VFX, rigging and more.', 'Browse the tools', 'from the maker of TokenSave', '135+ free tools'],
     };
     const txt = TXT[lang] || TXT[lang.split('-')[0]] || (lang.startsWith('zh') ? TXT['zh-cn'] : TXT.en);
     const url = 'https://gameshipkit.com/?utm_source=tokensave&utm_medium=side_banner&utm_campaign=' + encodeURIComponent(lang);
@@ -154,6 +154,9 @@ if (localCode && FX[localCode] && document.body.dataset.fx !== 'off') {
 .ts-gsk img{width:100%;height:auto;border-radius:8px;background:#0f0f12;image-rendering:pixelated;display:block}
 .ts-gsk .t{font-weight:600;margin:10px 0 4px;color:#fafafa}
 .ts-gsk .d{color:#a1a1aa;font-size:12px}
+.ts-gsk .n{display:inline-block;margin-top:10px;background:#f59e0b;color:#18181b;font-size:11px;font-weight:700;border-radius:999px;padding:2px 8px}
+.ts-gsk.in .n{margin-top:0}
+.ts-gsk .n + .t{margin-top:6px}
 .ts-gsk .b{margin-top:10px;background:#7c3aed;color:#fff;text-align:center;border-radius:8px;padding:7px 0;font-weight:600}
 .ts-gsk .b:hover{background:#6d28d9}
 .ts-gsk .x{position:absolute;top:2px;right:6px;background:none;border:0;color:#71717a;font-size:16px;cursor:pointer;padding:2px 4px}
@@ -170,7 +173,7 @@ if (localCode && FX[localCode] && document.body.dataset.fx !== 'off') {
 <button class="x" type="button" aria-label="Close">×</button>
 <a href="${url}" target="_blank" rel="noopener">
 <img src="https://gameshipkit.com/social-kit/monsters-horde.gif" alt="Pixel monsters made with GameShipKit" width="160" height="160" loading="lazy">
-<div class="w"><div class="t">${txt[0]}</div><div class="d">${txt[1]}</div><div class="b">${txt[2]} →</div></div></a>
+<div class="w"><div class="n">${txt[4]}</div><div class="t">${txt[0]}</div><div class="d">${txt[1]}</div><div class="b">${txt[2]} →</div></div></a>
 <div class="s">GameShipKit · ${txt[3]}</div>`;
     box.querySelector('.x').addEventListener('click', () => {
       box.remove();
