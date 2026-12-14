@@ -1,9 +1,9 @@
 // TokenSave — AI Image Cost Calculator page (tokensave.app/image)
-// Prices: USD per generated image, checked 2026-12-07.
+// Prices: USD per generated image, checked 2026-12-14.
 //   official = the model maker's own API pricing page
 //   runway   = Runway API pricing page (1 credit = $0.01)
 // Sources:
-//   Nano Banana 2.1 / 2 / 2 Lite / Pro ... ai.google.dev/gemini-api/docs/pricing (checked 2026-10-14; Nano Banana / Gemini 2.5 Flash Image shut down 2026-10-02)
+//   Nano Banana 3 / 2.1 / 2 / 2 Lite / Pro ... ai.google.dev/gemini-api/docs/pricing (Nano Banana 3 added 2026-12-14, 8K not shown; Nano Banana / Gemini 2.5 Flash Image shut down 2026-10-02)
 //   Grok Imagine .............. docs.x.ai/developers/pricing (Imagine API)
 //   FLUX.2 .................... bfl.ai/pricing (first MP + each additional MP; 1 MP = 1024x1024, max 4 MP)
 //   Luma Uni-1.1 .............. lumalabs.ai/api/pricing (text-to-image at 2048px)
@@ -18,6 +18,8 @@ import { tr, fx } from './common.js';
 const flux = (first, extra) => ({ '0.5k': first, '1k': first, '2k': first + 3 * extra });
 
 const MODELS = [
+  { name: 'Nano Banana 3',               sub: 'Gemini Nano Banana 3', by: 'Google', src: 'official',
+    p: { '1k': 0.0336, '2k': 0.0504, '4k': 0.113 } },
   { name: 'Nano Banana 2.1',             sub: 'Gemini Nano Banana 2.1', by: 'Google', src: 'official',
     p: { '1k': 0.0336, '2k': 0.0504, '4k': 0.113 } },
   { name: 'Nano Banana 2',               sub: 'Gemini 3.1 Flash Image', by: 'Google', src: 'official',
