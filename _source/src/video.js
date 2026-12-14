@@ -3,9 +3,9 @@
 //   official = the model maker's own API pricing page
 //   runway   = Runway API pricing page (1 credit = $0.01), used where the maker has no public per-second API price
 // Sources:
-//   Veo 3.1 ........ ai.google.dev/gemini-api/docs/pricing (audio included by default)
+//   Veo 3.1, Veo 3.1 Fast ... docs.dev.runwayml.com/guides/pricing (Gemini API shut down the Veo 3.1 preview models on 2026-10-22; Veo 3.1 Lite removed)
 //   Kling .......... kling.ai/document-api/pricing/base/video.md (Kling 3.0: 1 unit = $0.14; Kling 4.0: 1 unit = $0.157)
-//   Runway, Seedance, Hailuo, MiniMax H3 Max, Wan, HappyWan, HappyHorse, Gemini Omni Flash ... docs.dev.runwayml.com/guides/pricing
+//   Runway, Veo 3.1, Seedance, Hailuo, MiniMax H3 Max, Wan, HappyWan, HappyHorse, Gemini Omni Flash ... docs.dev.runwayml.com/guides/pricing
 //   Luma Ray 3.2 ... lumalabs.ai/api/pricing (billed per 5 s / 10 s clip)
 //   Grok Imagine ... docs.x.ai/developers/pricing (Imagine API)
 //   FLUX 3 Video ... bfl.ai/pricing (text/image-to-video; HD=720p, FHD=1080p, UHD=4K; audio included)
@@ -19,12 +19,11 @@ const both = (x, label) => ({ a: x, n: x, label });
 const silent = (x, label) => ({ a: null, n: x, label });
 
 const MODELS = [
-  { name: 'Veo 3.1',            by: 'Google',    src: 'official', audioIncl: true,
-    p: { '720': both(0.40), '1080': both(0.40), '4k': both(0.60) } },
-  { name: 'Veo 3.1 Fast',       by: 'Google',    src: 'official', audioIncl: true,
-    p: { '720': both(0.10), '1080': both(0.12), '4k': both(0.30) } },
-  { name: 'Veo 3.1 Lite',       by: 'Google',    src: 'official', audioIncl: true,
-    p: { '720': both(0.05), '1080': both(0.08) } },
+  // Veo 3.1 / Fast: Runway API rate (no resolution tiers on Runway; shown at 720p and 1080p)
+  { name: 'Veo 3.1',            by: 'Google',    src: 'runway',
+    p: { '720': { a: 0.40, n: 0.20 }, '1080': { a: 0.40, n: 0.20 } } },
+  { name: 'Veo 3.1 Fast',       by: 'Google',    src: 'runway',
+    p: { '720': { a: 0.15, n: 0.10 }, '1080': { a: 0.15, n: 0.10 } } },
   { name: 'Kling 3.0',          by: 'Kuaishou',  src: 'official',
     p: { '720': { a: 0.126, n: 0.084 }, '1080': { a: 0.168, n: 0.112 }, '4k': both(0.42) } },
   { name: 'Kling 3.0 Turbo',    by: 'Kuaishou',  src: 'official',

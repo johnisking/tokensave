@@ -2,6 +2,12 @@
   "checked": "2026-12-02",
   "source": "https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json",
   "models": {
+    "gpt-6-3-astra": {
+      "in": 8.0,
+      "out": 40.0,
+      "key": "gpt-6.3-astra",
+      "ctx": 922000
+    },
     "gpt-6-2-astra": {
       "in": 8.0,
       "out": 40.0,

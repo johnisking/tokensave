@@ -12,8 +12,10 @@ import { tr, fx } from './common.js';
 // =========================================================
 const PROVIDERS = {
   openai: [
+    // GPT-6.3 Astra: $8/$40, $16/$60 above a 272K-token prompt (developers.openai.com/api/docs/models/gpt-6.3-astra, checked 2026-12-14). GPT-6.2 Astra is now legacy.
+    { id: 'gpt-6-3-astra', name: 'GPT-6.3 Astra', in: 8.00,  out: 40.00, ratio: 1.00, exact: false, long: { over: 272000, in: 16.00, out: 60.00 } },
     // GPT-6.2 Astra and Sol (2026-11-17): developers.openai.com/api/docs/pricing, checked 2026-11-18. GPT-6 Astra is now legacy.
-    { id: 'gpt-6-2-astra', name: 'GPT-6.2 Astra', in: 8.00,  out: 40.00, ratio: 1.00, exact: false },
+    { id: 'gpt-6-2-astra', name: 'GPT-6.2 Astra (legacy)', in: 8.00,  out: 40.00, ratio: 1.00, exact: false },
     { id: 'gpt-6-2-sol',  name: 'GPT-6.2 Sol',   in: 2.00,  out: 10.00, ratio: 1.00, exact: false },
     { id: 'gpt-6-astra',  name: 'GPT-6 Astra (legacy)', in: 10.00, out: 50.00, ratio: 1.00, exact: false },
     { id: 'gpt-6-1-sol',  name: 'GPT-6.1 Sol',   in: 2.00,  out: 10.00, ratio: 1.00, exact: false },

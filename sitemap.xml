@@ -26,7 +26,7 @@
   </url>
   <url>
     <loc>https://tokensave.app/video</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tokensave.app/video"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tokensave.app/video"/>
   </url>
@@ -1582,22 +1582,50 @@
     </image:image>
   </url>
   <url>
+    <loc>https://tokensave.app/compare/gpt-6-3-astra-vs-claude-fable-5-2</loc>
+    <lastmod>2026-12-02</lastmod>
+    <image:image>
+      <image:loc>https://tokensave.app/img/compare/gpt-6-3-astra-vs-claude-fable-5-2-api-cost.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tokensave.app/compare/gpt-6-2-astra-vs-gpt-6-3-astra</loc>
+    <lastmod>2026-12-02</lastmod>
+    <image:image>
+      <image:loc>https://tokensave.app/img/compare/gpt-6-2-astra-vs-gpt-6-3-astra-api-cost.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tokensave.app/compare/gpt-6-3-astra-vs-claude-opus-5-5</loc>
+    <lastmod>2026-12-02</lastmod>
+    <image:image>
+      <image:loc>https://tokensave.app/img/compare/gpt-6-3-astra-vs-claude-opus-5-5-api-cost.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tokensave.app/compare/gpt-6-3-astra-vs-gemini-4-argon</loc>
+    <lastmod>2026-12-02</lastmod>
+    <image:image>
+      <image:loc>https://tokensave.app/img/compare/gpt-6-3-astra-vs-gemini-4-argon-api-cost.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://tokensave.app/compare/gpt-6-2-astra-vs-claude-fable-5-2</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <image:image>
       <image:loc>https://tokensave.app/img/compare/gpt-6-2-astra-vs-claude-fable-5-2-api-cost.svg</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://tokensave.app/compare/gpt-6-astra-vs-gpt-6-2-astra</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <image:image>
       <image:loc>https://tokensave.app/img/compare/gpt-6-astra-vs-gpt-6-2-astra-api-cost.svg</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://tokensave.app/compare/gpt-6-2-astra-vs-claude-opus-5-5</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <image:image>
       <image:loc>https://tokensave.app/img/compare/gpt-6-2-astra-vs-claude-opus-5-5-api-cost.svg</image:loc>
     </image:image>
@@ -1611,7 +1639,7 @@
   </url>
   <url>
     <loc>https://tokensave.app/compare/gpt-6-2-astra-vs-gemini-4-argon</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <image:image>
       <image:loc>https://tokensave.app/img/compare/gpt-6-2-astra-vs-gemini-4-argon-api-cost.svg</image:loc>
     </image:image>
@@ -1646,7 +1674,7 @@
   </url>
   <url>
     <loc>https://tokensave.app/openai-token-counter</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://tokensave.app/gemini-token-counter</loc>
@@ -1690,7 +1718,7 @@
   </url>
   <url>
     <loc>https://tokensave.app/claude-code-usage</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tokensave.app/claude-code-usage"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://tokensave.app/ko/claude-code-usage"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://tokensave.app/ja/claude-code-usage"/>
@@ -1698,7 +1726,7 @@
   </url>
   <url>
     <loc>https://tokensave.app/ko/claude-code-usage</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tokensave.app/claude-code-usage"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://tokensave.app/ko/claude-code-usage"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://tokensave.app/ja/claude-code-usage"/>
@@ -1706,7 +1734,7 @@
   </url>
   <url>
     <loc>https://tokensave.app/ja/claude-code-usage</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tokensave.app/claude-code-usage"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://tokensave.app/ko/claude-code-usage"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://tokensave.app/ja/claude-code-usage"/>

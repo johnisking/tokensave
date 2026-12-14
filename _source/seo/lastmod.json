@@ -184,8 +184,8 @@
 "hash": "c9c2b18434787233"
 },
 "https://tokensave.app/claude-code-usage": {
-"date": "2026-11-30",
-"hash": "302d048693e92b0e"
+"date": "2026-12-14",
+"hash": "0557e5383707b05d"
 },
 "https://tokensave.app/claude-token-counter": {
 "date": "2026-12-02",
@@ -212,28 +212,44 @@
 "hash": "a5f6b469f61e8efe"
 },
 "https://tokensave.app/compare/gpt-6-2-astra-vs-claude-fable-5-2": {
-"date": "2026-12-12",
-"hash": "8361b2e556ff0b74"
+"date": "2026-12-14",
+"hash": "1d8bb0471591b553"
 },
 "https://tokensave.app/compare/gpt-6-2-astra-vs-claude-opus-5-5": {
-"date": "2026-12-12",
-"hash": "7096b62cfa38018a"
+"date": "2026-12-14",
+"hash": "9e290d11c889451e"
 },
 "https://tokensave.app/compare/gpt-6-2-astra-vs-gemini-4-argon": {
-"date": "2026-12-12",
-"hash": "b1c431d363460ed2"
+"date": "2026-12-14",
+"hash": "e258e1addaccdc80"
+},
+"https://tokensave.app/compare/gpt-6-2-astra-vs-gpt-6-3-astra": {
+"date": "2026-12-02",
+"hash": "8cadc985a20bf572"
 },
 "https://tokensave.app/compare/gpt-6-2-sol-vs-claude-sonnet-5-5": {
 "date": "2026-12-12",
 "hash": "30f300a8f29b4648"
+},
+"https://tokensave.app/compare/gpt-6-3-astra-vs-claude-fable-5-2": {
+"date": "2026-12-02",
+"hash": "2b4f629c1dd75037"
+},
+"https://tokensave.app/compare/gpt-6-3-astra-vs-claude-opus-5-5": {
+"date": "2026-12-02",
+"hash": "1260fef09ef3f24a"
+},
+"https://tokensave.app/compare/gpt-6-3-astra-vs-gemini-4-argon": {
+"date": "2026-12-02",
+"hash": "e41ca5726653906b"
 },
 "https://tokensave.app/compare/gpt-6-astra-vs-claude-fable-5-2": {
 "date": "2026-11-10",
 "hash": "6cf474a77320a283"
 },
 "https://tokensave.app/compare/gpt-6-astra-vs-gpt-6-2-astra": {
-"date": "2026-12-12",
-"hash": "ba3cd396c771456d"
+"date": "2026-12-14",
+"hash": "6cceb0e20eaac962"
 },
 "https://tokensave.app/compare/gpt-6-luna-vs-claude-haiku-4-5": {
 "date": "2026-12-12",
@@ -616,8 +632,8 @@
 "hash": "af11c4907af4a9b8"
 },
 "https://tokensave.app/ja/claude-code-usage": {
-"date": "2026-11-30",
-"hash": "206800c009dc77ea"
+"date": "2026-12-14",
+"hash": "bc66b878a443ba5e"
 },
 "https://tokensave.app/ja/claude-token-counter": {
 "date": "2026-12-02",
@@ -792,8 +808,8 @@
 "hash": "d6a8591bc52467b5"
 },
 "https://tokensave.app/ko/claude-code-usage": {
-"date": "2026-11-30",
-"hash": "50cd0fb48007249b"
+"date": "2026-12-14",
+"hash": "85ed955834a04e51"
 },
 "https://tokensave.app/ko/claude-token-counter": {
 "date": "2026-12-02",
@@ -828,8 +844,8 @@
 "hash": "e02ae5cb90a275e3"
 },
 "https://tokensave.app/openai-token-counter": {
-"date": "2026-12-02",
-"hash": "4ff448f7e217c8b1"
+"date": "2026-12-14",
+"hash": "b8775ea078eb23ba"
 },
 "https://tokensave.app/pl/": {
 "date": "2026-10-21",
@@ -964,8 +980,8 @@
 "hash": "4b471491bf78328f"
 },
 "https://tokensave.app/video": {
-"date": "2026-11-30",
-"hash": "9f33554b40eb6a67"
+"date": "2026-12-14",
+"hash": "ef13888f14f4ea26"
 },
 "https://tokensave.app/zh-cn/": {
 "date": "2026-10-21",
