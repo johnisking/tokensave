@@ -1,14 +1,15 @@
 // TokenSave — AI Video Cost Calculator page (tokensave.app/video)
-// Prices: USD list prices, checked 2026-12-14.
+// Prices: USD list prices, checked 2026-12-21.
 //   official = the model maker's own API pricing page
 //   runway   = Runway API pricing page (1 credit = $0.01), used where the maker has no public per-second API price
 // Sources:
 //   Veo 3.1, Veo 3.1 Fast ... docs.dev.runwayml.com/guides/pricing (Gemini API shut down the Veo 3.1 preview models on 2026-10-22; Veo 3.1 Lite removed)
-//   Kling .......... kling.ai/document-api/pricing/base/video.md (Kling 3.0: 1 unit = $0.14; Kling 4.0: 1 unit = $0.157)
+//   Kling .......... kling.ai/document-api/pricing/base/video.md (Kling 3.0: 1 unit = $0.14; Kling 4.0: 1 unit = $0.157; Kling 4.5 Preview at list price, not the limited-time offer)
 //   Runway, Veo 3.1, Seedance, Hailuo, MiniMax H3 Max, Wan, HappyWan, HappyHorse, Gemini Omni Flash ... docs.dev.runwayml.com/guides/pricing
 //   Luma Ray 3.2 ... lumalabs.ai/api/pricing (billed per 5 s / 10 s clip)
 //   Grok Imagine ... docs.x.ai/developers/pricing (Imagine API)
 //   FLUX 3 Video ... bfl.ai/pricing (text/image-to-video; HD=720p, FHD=1080p, UHD=4K; audio included)
+//   FLUX 3.1 Video . bfl.ai/pricing (list price; text/image-to-video; added 2026-12-21)
 // Sora 2 is excluded: OpenAI removed it from the API on 2026-09-24.
 
 import { tr, fx } from './common.js';
@@ -30,6 +31,8 @@ const MODELS = [
     p: { '720': both(0.112), '1080': both(0.14) } },
   { name: 'Kling 4.0',          by: 'Kuaishou',  src: 'official', audioIncl: true,
     p: { '720': both(0.157), '1080': both(0.235), '4k': both(0.549) } },
+  { name: 'Kling 4.5 Preview',  by: 'Kuaishou',  src: 'official',
+    p: { '480': both(0.066), '1080': both(0.246) } },
   { name: 'Kling 4.0 Flash',    by: 'Kuaishou',  src: 'official', audioIncl: true,
     p: { '720': both(0.094) } },
   { name: 'Runway Gen-4.5',     by: 'Runway',    src: 'official',
@@ -47,12 +50,18 @@ const MODELS = [
     p: { '480': both(0.05), '720': both(0.07) } },
   { name: 'FLUX 3 Video',       by: 'Black Forest Labs', src: 'official', audioIncl: true,
     p: { '720': both(0.15), '1080': both(0.24), '4k': both(0.41) } },
+  { name: 'FLUX 3.1 Video',     by: 'Black Forest Labs', src: 'official', audioIncl: true,
+    p: { '720': both(0.12), '1080': both(0.22), '4k': both(0.41) } },
+  { name: 'FLUX 3.1 Video Fast', by: 'Black Forest Labs', src: 'official', audioIncl: true,
+    p: { '720': both(0.10), '1080': both(0.20), '4k': both(0.39) } },
   { name: 'FLUX 3 Video Draft', by: 'Black Forest Labs', src: 'official', audioIncl: true,
     p: { '720': both(0.06) } },
   { name: 'Seedance 2.0',       by: 'ByteDance', src: 'runway',
     p: { '480': both(0.14), '720': both(0.30), '1080': both(0.40), '4k': both(1.50) } },
   { name: 'Seedance 2.0 Fast',  by: 'ByteDance', src: 'runway',
     p: { '480': both(0.11), '720': both(0.24) } },
+  { name: 'Seedance 2.6',       by: 'ByteDance', src: 'runway',
+    p: { '720': both(0.32), '1080': both(0.72), '4k': both(1.17) } },
   { name: 'Seedance 2.5',       by: 'ByteDance', src: 'runway',
     p: { '480': both(0.20), '720': both(0.30), '1080': both(0.68), '4k': both(1.10) } },
   { name: 'Seedance 2.5 Flash', by: 'ByteDance', src: 'runway',

@@ -1,5 +1,5 @@
 // TokenSave — AI Image Cost Calculator page (tokensave.app/image)
-// Prices: USD per generated image, checked 2026-12-14.
+// Prices: USD per generated image, checked 2026-12-21.
 //   official = the model maker's own API pricing page
 //   runway   = Runway API pricing page (1 credit = $0.01)
 // Sources:
@@ -9,6 +9,7 @@
 //   Luma Uni-1.1 .............. lumalabs.ai/api/pricing (text-to-image at 2048px)
 //   GPT Image, Seedream 5 / 5.5, MiniMax H3 Image, Runway Gen-4 Image ... docs.dev.runwayml.com/guides/pricing (GPT Image 2.5/2.6: 1:1 aspect ratio)
 //   FLUX 3 Image ............... bfl.ai/pricing (per image by tier)
+//   FLUX 3.1 Image ............. bfl.ai/pricing (list price, Quality / Fast; added 2026-12-21)
 // Grok Imagine Image Quality removed: xAI retired it on 2026-11-02 (now routes to Image 2.0 low).
 // Resolutions: 0.5k = 512px, 1k = 1024px, 2k = 2048px (4 MP), 4k = 4096px (16 MP)
 
@@ -38,6 +39,8 @@ const MODELS = [
   { name: 'GPT Image 2.5 · max',         by: 'OpenAI', src: 'runway', p: { '1k': 0.42, '2k': 0.63, '4k': 0.75 } },
   { name: 'GPT Image 2 · medium',        by: 'OpenAI', src: 'runway', p: { '1k': 0.05, '2k': 0.05, '4k': 0.11 } },
   { name: 'GPT Image 2 · high',          by: 'OpenAI', src: 'runway', p: { '1k': 0.20, '2k': 0.20, '4k': 0.41 } },
+  { name: 'FLUX 3.1 Image',              by: 'Black Forest Labs', src: 'official', p: { '1k': 0.03, '2k': 0.06, '4k': 0.28 } },
+  { name: 'FLUX 3.1 Image Fast',         by: 'Black Forest Labs', src: 'official', p: { '1k': 0.015, '2k': 0.04, '4k': 0.11 } },
   { name: 'FLUX 3 Image',                by: 'Black Forest Labs', src: 'official', p: { '1k': 0.048, '2k': 0.10, '4k': 0.607 } },
   { name: 'FLUX 3 Image Klein',          by: 'Black Forest Labs', src: 'official', p: { '1k': 0.009, '2k': 0.014, '4k': 0.036 } },
   { name: 'FLUX.2 [max]',                by: 'Black Forest Labs', src: 'official', p: flux(0.07, 0.03) },
