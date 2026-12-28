@@ -1,5 +1,5 @@
 // TokenSave — AI Video Cost Calculator page (tokensave.app/video)
-// Prices: USD list prices, checked 2026-12-21.
+// Prices: USD list prices, checked 2026-12-28.
 //   official = the model maker's own API pricing page
 //   runway   = Runway API pricing page (1 credit = $0.01), used where the maker has no public per-second API price
 // Sources:
@@ -10,6 +10,8 @@
 //   Grok Imagine ... docs.x.ai/developers/pricing (Imagine API)
 //   FLUX 3 Video ... bfl.ai/pricing (text/image-to-video; HD=720p, FHD=1080p, UHD=4K; audio included)
 //   FLUX 3.1 Video . bfl.ai/pricing (list price; text/image-to-video; added 2026-12-21)
+//   Muse Video 2 ... docs.dev.runwayml.com/guides/pricing (Runway's own model, 720p, audio included; added 2026-12-28)
+//   HappyWan Prime 4K = 4K SDR rate (added 2026-12-28; 4K HDR $0.59/s not shown)
 // Sora 2 is excluded: OpenAI removed it from the API on 2026-09-24.
 
 import { tr, fx } from './common.js';
@@ -39,6 +41,8 @@ const MODELS = [
     p: { '720': silent(0.12) } },
   { name: 'Runway Gen-4 Turbo', by: 'Runway',    src: 'official',
     p: { '720': silent(0.05) } },
+  { name: 'Muse Video 2',       by: 'Runway',    src: 'official', audioIncl: true,
+    p: { '720': both(0.08) } },
   { name: 'Luma Ray 3.2',       by: 'Luma AI',   src: 'official', clipBilled: true,
     // price per 5 s clip / 10 s clip
     p: { '480': { a: null, n: [0.15, 0.45], label: '540p' }, '720': { a: null, n: [0.30, 0.90] }, '1080': { a: null, n: [1.20, 3.60] } } },
@@ -79,7 +83,7 @@ const MODELS = [
   { name: 'HappyWan',           by: 'Alibaba',   src: 'runway',
     p: { '480': both(0.05), '720': both(0.10), '1080': both(0.20) } },
   { name: 'HappyWan Prime',     by: 'Alibaba',   src: 'runway',
-    p: { '480': both(0.068), '720': both(0.14), '1080': both(0.28) } },
+    p: { '480': both(0.068), '720': both(0.14), '1080': both(0.28), '4k': both(0.51, '4K SDR') } },
   { name: 'HappyHorse 1.0',     by: 'Alibaba',   src: 'runway',
     p: { '720': both(0.15), '1080': both(0.30) } },
   { name: 'Gemini Omni Flash',  by: 'Google',    src: 'runway',
