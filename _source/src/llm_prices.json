@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-02",
+  "checked": "2027-01-02",
   "source": "https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json",
   "models": {
     "gpt-6-3-astra": {
@@ -81,8 +81,8 @@
       "ctx": 1048576
     },
     "gemini-3-8-flash": {
-      "in": 0.75,
-      "out": 3.75,
+      "in": 1.5,
+      "out": 7.5,
       "key": "gemini-3.8-flash",
       "ctx": 1048576
     },
